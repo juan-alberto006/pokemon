@@ -9,9 +9,9 @@ public class PokedexController {
         this.pokedex = pokedex;
     }
     void init(){
-        do {
-            monstrarMenu();
-        } while (!leer.equals("salir"));
+        
+           pokedex.mostrarMenu();
+    
 
 
     }
